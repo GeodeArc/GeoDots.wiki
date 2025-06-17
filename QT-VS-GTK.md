@@ -15,7 +15,7 @@ GTK and QT are toolkits used for creating [graphical interfaces](https://en.wiki
 
 <h2>Examples of QT apps</h2>
 
-![qt-apps](https://github.com/user-attachments/assets/d830d779-8b8d-45e7-a9de-4483a715514d)
+![qt-apps](https://github.com/user-attachments/assets/1412313f-d2bb-4b2d-9556-ce11367535a7)
 
 <h2>What toolkit is better?</h2>
 
