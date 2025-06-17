@@ -5,7 +5,7 @@ GTK and QT are toolkits used for creating [graphical interfaces](https://en.wiki
 
 [QT](https://www.qt.io/) (pronounced 'cute') is a framework that is usually found in the [KDE](https://kde.org/) applications, providing a wide range of tools to create fast/feature rich applications. Apps designed around the [QT framework](https://www.qt.io/product/framework) put functionality/features first, meaning that these apps have extensive options and customization opportunities. QT is made to be cross platform, meaning apps designed with the framework will be functional outside of KDE, and even outside of Linux.
 
-[GTK](https://www.gtk.org/) (simply 'gee tee kay') is a framwork primarily found in [GNOME](https://www.gnome.org/)/[Gnome Circle](https://circle.gnome.org/) applications. It provides the tools to create consistent/responsive applications that fit well within the GNOME ecosystem. GTK aims to provide simple elements that keep applications functional and simplistic. These apps can be seen across [Flathub](https://flathub.org/), and generally follow [GNOMES HIG](https://developer.gnome.org/hig/index.html) (Human Interface Guidelines).
+[GTK](https://www.gtk.org/) (simply 'jee tee kay') is a framwork primarily found in [GNOME](https://www.gnome.org/)/[Gnome Circle](https://circle.gnome.org/) applications. It provides the tools to create consistent/responsive applications that fit well within the GNOME ecosystem. GTK aims to provide simple elements that keep applications functional and simplistic. These apps can be seen across [Flathub](https://flathub.org/), and generally follow [GNOMES HIG](https://developer.gnome.org/hig/index.html) (Human Interface Guidelines).
 
 </body>
 
