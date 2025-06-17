@@ -23,9 +23,19 @@ There is no real 'better' toolkit between GTK and QT. I would go with GTK if you
 
 <h2>What apps does GeoDots install for each toolkit?</h2>
 
-QT:
-<li></li>
-<li></li>
+<h3>QT:</h3>
+<li>Dolphin (Files) - dolphin</li>
+<li>KWrite (Text editor) - kwrite</li>
+<li>Kate (Advanced text editor) - kate</li>
+<li>Discover (Software) - discover</li>
+<li>Gwenview (Image viewer) - gwenview</li>
+<li>KWallet (Keyring Management) - kwallet</li>
+<li>Hyprpolkitagent (Policykit) - hyprpolkitagent</li>
 
-
-GTK
+<h3>GTK:</h3>
+<li>Files - nautilus</li>
+<li>Text Editor - gnome-text-editor</li>
+<li>GNOME Software - gnome-software</li>
+<li>Image Viewer - loupe</li>
+<li>GNOME Keyring - gnome-keyring</li>
+<li>GNOME Polkit - polkit-gnome</li>
