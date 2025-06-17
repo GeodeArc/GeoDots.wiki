@@ -4,7 +4,7 @@
 Learn more about GeoDots, and how to configure/change stuff here.
 
 <h2>Getting Started</h2>
-<li>❌ Overview of GeoDots</li>
+<li>✅ Overview of GeoDots</li>
 <li>❌ Install Script Information</li>
 <li>✅ GTK or QT?</li>
 <li>✅ SDDM Themes</li>
