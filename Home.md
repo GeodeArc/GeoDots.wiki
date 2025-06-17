@@ -9,7 +9,7 @@ Learn more about GeoDots, and how to configure/change stuff here.
 <li>✅ GTK or QT?</li>
 <li>✅ SDDM Themes</li>
 
-<h2>❌ Dotfiles Specifics</h2>
+<h2>Dotfiles Specifics</h2>
 <li>❌ Maintaining your setup</li>
 <li>❌ Customizing Dotfiles</li>
 <li>❌ Themes/Presets</li>
