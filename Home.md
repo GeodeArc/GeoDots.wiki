@@ -1,19 +1,15 @@
-**Welcome to the GeoDots wiki!**
-
+# **Welcome to the GeoDots wiki!**
 Current Progress: 0%
 
-Pages to complete:
-- Installation
-  - GTK VS QT
-  - Fonts
-  - AUR Helpers
-  - Installation Troubleshooting
+## Getting Started
+- Overview of GeoDots
+- Install Script Information
+- GTK or QT?
+- SDDM Themes
 
-- Dotfiles
-  - Changing default display/display size etc
-  - Keybinds customization
-  - Bar (Waybar) Customization
-  - Lock screen (Hyprlock) Customization
-  - Default theme/mode presets
+## Dotfiles Specifics
+- Maintaining your setup
+- Customizing Dotfiles
+- Themes/Presets
 
-more probably yeh
+### More may come later!
