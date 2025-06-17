@@ -1,5 +1,5 @@
 > [!NOTE]
-> You can update the SDDM wallpaper with the script located at: `~/Dots/Scripts/Theme/update_sddm.sh`
+> You can update the SDDM wallpaper with the script located at: `~/Dots/Scripts/Themes/update_sddm.sh`
 
 If you select the 'SDDM' during display manager selection, you will have 5 options to choose from.
 
