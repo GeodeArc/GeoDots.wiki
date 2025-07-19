@@ -11,25 +11,28 @@ You can select a theme using the built in rofi menu (Super + M)
 
 ### These themes alter:
 
-All themes:
-- Waybar
+##
+
+Waybar
 
 <img width="100%" height="auto" alt="waybar 1" src="https://github.com/user-attachments/assets/a4903848-02b5-4103-b0f0-f868b4897ee1" />
 <img width="100%" height="auto" alt="waybar 2" src="https://github.com/user-attachments/assets/5732f9df-a397-4ddb-a71f-39bba70f1c27" />
 <img width="100%" height="auto" alt="waybar 3" src="https://github.com/user-attachments/assets/6f05a192-a778-40fc-88ff-eb5deba172e5" />
 
-- Swaync
+Swaync
 
 <img width="33%" height="auto" alt="swaync 1" src="https://github.com/user-attachments/assets/56731754-9dd9-41ba-ae1e-2976d498c0f7" />
 <img width="33%" height="auto" alt="swaync 2" src="https://github.com/user-attachments/assets/f200de48-b149-4683-86b1-b9826e87c6dd" />
 <img width="33%" height="auto" alt="swaync 3" src="https://github.com/user-attachments/assets/5bd619e8-2cb8-4ab7-afaf-548056d37363" />
 
 
-- Rofi
+Rofi
 
 <img width="33%" height="auto" alt="rofi 1" src="https://github.com/user-attachments/assets/f24ce0f2-6b03-4dc9-bc92-9bfb7235a2aa" />
 <img width="33%" height="auto" alt="rofi 2" src="https://github.com/user-attachments/assets/5ecdca6d-9be0-4a7b-bfbd-470dfa668c23" />
 <img width="33%" height="auto" alt="rofi 3" src="https://github.com/user-attachments/assets/4991c664-bb95-4ec7-80a0-8f1a771e7037" />
+
+##
 
 Depending on the theme
 - Mouse Cursor ([bibata](https://www.bibata.live/))
