@@ -1,4 +1,6 @@
-### There are three theming modes that come preinstalled with GeoDots. These are:
+### GeoDots Modes/Presents
+
+There are three theming modes that come preinstalled with GeoDots. These are:
 - Light Mode
 - Dark Mode
 - Game Mode
@@ -9,9 +11,7 @@ You can select a theme using the built in rofi menu (Super + M)
 
 #
 
-### These themes alter:
-
-##
+### Theme previews (Dark, Light, Game)
 
 Waybar
 
@@ -32,9 +32,11 @@ Rofi
 <img width="33%" height="auto" alt="rofi 2" src="https://github.com/user-attachments/assets/5ecdca6d-9be0-4a7b-bfbd-470dfa668c23" />
 <img width="33%" height="auto" alt="rofi 3" src="https://github.com/user-attachments/assets/4991c664-bb95-4ec7-80a0-8f1a771e7037" />
 
-##
+#
 
-Depending on the theme
+### Other stuff
+
+Depending on the theme, these may also be edited.
 - Mouse Cursor ([bibata](https://www.bibata.live/))
 - GTK 3/4 (for Light/Dark)
 - Hyprland Styling (e.g border radius, width, color etc)
